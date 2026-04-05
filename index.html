@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GeoSpectra – Premier Geospatial Analysis & QGIS Specialists. We deliver precision mapping, spatial analytics, remote sensing, and GIS consulting services that transform raw geographic data into actionable intelligence." />
+  <title>GeoSpectra | Geospatial Analysis & QGIS Specialists</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="url(#logoGrad)" stroke-width="2"/>
+            <path d="M8 20 Q14 10 20 20 Q26 30 32 20" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+            <line x1="20" y1="2" x2="20" y2="38" stroke="url(#logoGrad)" stroke-width="1" stroke-dasharray="2 3"/>
+            <line x1="2" y1="20" x2="38" y2="20" stroke="url(#logoGrad)" stroke-width="1" stroke-dasharray="2 3"/>
+            <circle cx="20" cy="20" r="3" fill="url(#logoGrad)"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#00d4ff"/>
+                <stop offset="100%" style="stop-color:#00ff9d"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">Geo<span class="logo-accent">Spectra</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#tools" class="nav-link">Tools</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="nav-cta-btn">Start a Project</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="hero-bg.png" alt="Geospatial satellite map background" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        QGIS Certified Specialists
+      </div>
+      <h1 class="hero-title">
+        Turning Coordinates<br/>
+        Into <span class="hero-gradient-text">Intelligence</span>
+      </h1>
+      <p class="hero-subtitle">
+        Premier geospatial analysis, precision mapping & GIS consulting services
+        that transform raw geographic data into powerful, actionable insights.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num" data-target="340">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="48">0</span><span class="stat-suffix"></span>
+          <span class="stat-label">Countries Mapped</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="12">0</span><span class="stat-suffix">yr</span>
+          <span class="stat-label">GIS Experience</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary" id="explore-services-btn">
+          <span>Explore Services</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#projects" class="btn-secondary" id="view-projects-btn">View Projects</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- About Strip -->
+  <section class="about-strip">
+    <div class="strip-container">
+      <div class="strip-items">
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Spatial Analysis
+        </div>
+        <div class="strip-dot">•</div>
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          QGIS & ArcGIS Pro
+        </div>
+        <div class="strip-dot">•</div>
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Remote Sensing
+        </div>
+        <div class="strip-dot">•</div>
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Terrain Modeling
+        </div>
+        <div class="strip-dot">•</div>
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+          Web GIS Solutions
+        </div>
+        <div class="strip-dot">•</div>
+        <div class="strip-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          Environmental GIS
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">What We Do</div>
+        <h2 class="section-title">Expert GIS & Geospatial Services</h2>
+        <p class="section-subtitle">From raw satellite imagery to precision-engineered spatial databases, we deliver end-to-end geospatial solutions.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" id="service-spatial">
+          <div class="service-icon-wrap" style="--icon-color: #00d4ff;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <h3 class="service-title">Spatial Analysis & Modeling</h3>
+          <p class="service-desc">Advanced vector and raster analysis, proximity modeling, suitability mapping, and geostatistical techniques using QGIS, Python, and R.</p>
+          <ul class="service-features">
+            <li>Network analysis & routing</li>
+            <li>Kriging & interpolation</li>
+            <li>Overlay & hot-spot analysis</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #00d4ff20; --tag-border: #00d4ff40; --tag-text: #00d4ff;">Spatial AI</div>
+        </div>
+
+        <div class="service-card featured" id="service-remote-sensing">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-icon-wrap" style="--icon-color: #00ff9d;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
+          </div>
+          <h3 class="service-title">Remote Sensing & Imagery</h3>
+          <p class="service-desc">Satellite and aerial imagery processing, multispectral analysis, change detection, NDVI computation, and land cover classification workflows.</p>
+          <ul class="service-features">
+            <li>Sentinel-2 & Landsat processing</li>
+            <li>NDVI, EVI, NDWI indices</li>
+            <li>Land cover classification</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #00ff9d20; --tag-border: #00ff9d40; --tag-text: #00ff9d;">Satellite Imagery</div>
+        </div>
+
+        <div class="service-card" id="service-terrain">
+          <div class="service-icon-wrap" style="--icon-color: #a78bfa;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l5-9 4 6 3-5 6 8H3z"/></svg>
+          </div>
+          <h3 class="service-title">Terrain & DEM Analysis</h3>
+          <p class="service-desc">Digital Elevation Model creation, hillshade rendering, slope/aspect analysis, watershed delineation, and 3D terrain visualization.</p>
+          <ul class="service-features">
+            <li>DEM / DSM / DTM creation</li>
+            <li>Viewshed & LOS analysis</li>
+            <li>Hydrological modeling</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #a78bfa20; --tag-border: #a78bfa40; --tag-text: #a78bfa;">Elevation Data</div>
+        </div>
+
+        <div class="service-card" id="service-cartography">
+          <div class="service-icon-wrap" style="--icon-color: #fb923c;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          </div>
+          <h3 class="service-title">Cartographic Design</h3>
+          <p class="service-desc">Professional map design and layout for print and digital media, atlas production, custom symbology, and publication-ready cartographic outputs.</p>
+          <ul class="service-features">
+            <li>Print & web map publishing</li>
+            <li>Atlas & report generation</li>
+            <li>Custom symbology design</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #fb923c20; --tag-border: #fb923c40; --tag-text: #fb923c;">Map Design</div>
+        </div>
+
+        <div class="service-card" id="service-webgis">
+          <div class="service-icon-wrap" style="--icon-color: #38bdf8;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="service-title">Web GIS Development</h3>
+          <p class="service-desc">Interactive web mapping applications using Leaflet, MapLibre, OpenLayers, GeoServer, and QGIS Server deployments with REST APIs.</p>
+          <ul class="service-features">
+            <li>Interactive web maps</li>
+            <li>GeoServer / QGIS Server</li>
+            <li>WMS / WFS / REST APIs</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #38bdf820; --tag-border: #38bdf840; --tag-text: #38bdf8;">Web Mapping</div>
+        </div>
+
+        <div class="service-card" id="service-env">
+          <div class="service-icon-wrap" style="--icon-color: #4ade80;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="service-title">Environmental GIS</h3>
+          <p class="service-desc">Habitat mapping, ecological connectivity analysis, flood risk modeling, urban heat island assessment, and climate change spatial studies.</p>
+          <ul class="service-features">
+            <li>Habitat connectivity models</li>
+            <li>Flood risk & hazard maps</li>
+            <li>Carbon stock assessment</li>
+          </ul>
+          <div class="service-tag" style="--tag-color: #4ade8020; --tag-border: #4ade8040; --tag-text: #4ade80;">Eco Mapping</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Our Work</div>
+        <h2 class="section-title">Featured Geospatial Projects</h2>
+        <p class="section-subtitle">A selection of precision-engineered spatial analysis projects delivered worldwide.</p>
+      </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+        <button class="filter-btn" data-filter="remote-sensing" id="filter-rs">Remote Sensing</button>
+        <button class="filter-btn" data-filter="urban" id="filter-urban">Urban Planning</button>
+        <button class="filter-btn" data-filter="environmental" id="filter-env">Environmental</button>
+        <button class="filter-btn" data-filter="infrastructure" id="filter-infra">Infrastructure</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card" data-category="remote-sensing" id="project-1">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Amazon Deforestation Monitoring" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Sentinel-2</span>
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">Python</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Remote Sensing</div>
+            <h3 class="project-title">Amazon Basin Deforestation Monitoring</h3>
+            <p class="project-desc">Multi-temporal change detection using Sentinel-2 imagery to track deforestation across 2.4M km² of the Amazon basin with 94% accuracy.</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Brazil</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card tall" data-category="urban" id="project-2">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Urban Heat Island" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">Landsat-9</span>
+                <span class="tech-tag">SAGA</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Urban Planning</div>
+            <h3 class="project-title">Urban Heat Island Mapping – Singapore</h3>
+            <p class="project-desc">Thermal infrared analysis and spatial clustering to identify urban heat corridors and optimize green infrastructure placement across 728 km².</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Singapore</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="environmental" id="project-3">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Flood Risk Mapping" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">HEC-RAS</span>
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">DEM</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Environmental</div>
+            <h3 class="project-title">Mekong Delta Flood Risk Atlas</h3>
+            <p class="project-desc">100-year flood return period mapping integrating SRTM DEM, HEC-RAS hydraulic modeling, and vulnerability assessments for 17 provinces.</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Vietnam</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="infrastructure" id="project-4">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Pipeline Route Optimization" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">PostGIS</span>
+                <span class="tech-tag">pgRouting</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Infrastructure</div>
+            <h3 class="project-title">East Africa Pipeline Route Optimization</h3>
+            <p class="project-desc">Least-cost path analysis integrating 24 spatial constraints including terrain, ecology, and social factors for 1,400 km pipeline corridor.</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Uganda/Tanzania</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="remote-sensing" id="project-5">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Glacier Retreat Monitoring" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">Copernicus</span>
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">GRASS GIS</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Remote Sensing</div>
+            <h3 class="project-title">Himalayan Glacier Retreat Analysis</h3>
+            <p class="project-desc">30-year time-series analysis of glacial retreat using Landsat and Copernicus data, quantifying 23% ice mass loss across 847 glaciers.</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nepal/Tibet</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="urban" id="project-6">
+          <div class="project-img-wrap">
+            <img src="map-viz.png" alt="Transit Accessibility" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-tech-tags">
+                <span class="tech-tag">GTFS</span>
+                <span class="tech-tag">QGIS</span>
+                <span class="tech-tag">OpenStreetMap</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Urban Planning</div>
+            <h3 class="project-title">Transit Accessibility Assessment – Nairobi</h3>
+            <p class="project-desc">Walk-time isochrone mapping and equity analysis for 3.5M residents, revealing transit deserts and informing route optimization decisions.</p>
+            <div class="project-meta">
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kenya</span>
+              <span class="meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>2023</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section id="tools" class="tools">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Our Toolkit</div>
+        <h2 class="section-title">Powered by Industry-Leading GIS Technology</h2>
+        <p class="section-subtitle">We leverage the best geospatial software, Python libraries, and cloud platforms to deliver accurate, scalable results.</p>
+      </div>
+      <div class="tools-categories">
+        <div class="tool-category" id="tool-cat-desktop">
+          <h3 class="tool-cat-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Desktop GIS
+          </h3>
+          <div class="tools-list">
+            <div class="tool-pill">QGIS 3.x</div>
+            <div class="tool-pill">ArcGIS Pro</div>
+            <div class="tool-pill">GRASS GIS</div>
+            <div class="tool-pill">SAGA GIS</div>
+            <div class="tool-pill">MapInfo</div>
+            <div class="tool-pill">Global Mapper</div>
+          </div>
+        </div>
+        <div class="tool-category" id="tool-cat-programming">
+          <h3 class="tool-cat-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Programming & Libraries
+          </h3>
+          <div class="tools-list">
+            <div class="tool-pill">Python / PyQGIS</div>
+            <div class="tool-pill">GeoPandas</div>
+            <div class="tool-pill">Shapely</div>
+            <div class="tool-pill">Rasterio</div>
+            <div class="tool-pill">GDAL / OGR</div>
+            <div class="tool-pill">R / sf Package</div>
+            <div class="tool-pill">PostGIS</div>
+            <div class="tool-pill">pgRouting</div>
+          </div>
+        </div>
+        <div class="tool-category" id="tool-cat-remote">
+          <h3 class="tool-cat-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/></svg>
+            Remote Sensing
+          </h3>
+          <div class="tools-list">
+            <div class="tool-pill">SNAP ESA</div>
+            <div class="tool-pill">ENVI</div>
+            <div class="tool-pill">Google Earth Engine</div>
+            <div class="tool-pill">Orfeo ToolBox</div>
+            <div class="tool-pill">SCP Plugin</div>
+            <div class="tool-pill">Sen2Cor</div>
+          </div>
+        </div>
+        <div class="tool-category" id="tool-cat-web">
+          <h3 class="tool-cat-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Web & Cloud GIS
+          </h3>
+          <div class="tools-list">
+            <div class="tool-pill">GeoServer</div>
+            <div class="tool-pill">QGIS Server</div>
+            <div class="tool-pill">MapLibre GL</div>
+            <div class="tool-pill">Leaflet.js</div>
+            <div class="tool-pill">OpenLayers</div>
+            <div class="tool-pill">ArcGIS Online</div>
+            <div class="tool-pill">AWS + GeoTIFF</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="team">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">The Specialists</div>
+        <h2 class="section-title">Meet Our GIS Experts</h2>
+        <p class="section-subtitle">A multidisciplinary team of geographers, data scientists, and spatial engineers with deep domain expertise.</p>
+      </div>
+      <div class="team-grid">
+
+        <div class="team-card" id="team-dr-patel">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+              <span class="avatar-initials">AP</span>
+            </div>
+            <div class="team-status">GIS Lead</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Dr. Ananya Patel</h3>
+            <div class="team-role">Principal GIS Scientist</div>
+            <p class="team-bio">PhD in Geospatial Engineering. 14 years in remote sensing and spatial statistics. Former NASA researcher. Certified QGIS Professional.</p>
+            <div class="team-skills">
+              <span class="skill-chip">Remote Sensing</span>
+              <span class="skill-chip">PyQGIS</span>
+              <span class="skill-chip">Machine Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-marcus">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+              <span class="avatar-initials">ML</span>
+            </div>
+            <div class="team-status">Terrain Expert</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Marcus Lindqvist</h3>
+            <div class="team-role">Terrain & DEM Specialist</div>
+            <p class="team-bio">MSc in Physical Geography. Expert in LiDAR processing, hydrological modeling, and 3D terrain visualization. 10 years in Arctic research.</p>
+            <div class="team-skills">
+              <span class="skill-chip">LiDAR</span>
+              <span class="skill-chip">GRASS GIS</span>
+              <span class="skill-chip">3D Modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-yuki">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" style="background: linear-gradient(135deg, #0d1117, #161b22, #21262d);">
+              <span class="avatar-initials">YT</span>
+            </div>
+            <div class="team-status">Web GIS Dev</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Yuki Tanaka</h3>
+            <div class="team-role">Web GIS Developer</div>
+            <p class="team-bio">Full-stack developer specializing in interactive web mapping. Expert in PostGIS, GeoServer, MapLibre GL, and cloud-native geospatial pipelines.</p>
+            <div class="team-skills">
+              <span class="skill-chip">PostGIS</span>
+              <span class="skill-chip">MapLibre</span>
+              <span class="skill-chip">GeoServer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="team-amara">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" style="background: linear-gradient(135deg, #003d2e, #005c44, #007a5c);">
+              <span class="avatar-initials">AK</span>
+            </div>
+            <div class="team-status">Env. Analyst</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Amara Kouyaté</h3>
+            <div class="team-role">Environmental GIS Analyst</div>
+            <p class="team-bio">MSc in Environmental Science. Specializes in habitat connectivity, ecosystem service mapping, and climate vulnerability assessments across Africa and Asia.</p>
+            <div class="team-skills">
+              <span class="skill-chip">Ecology GIS</span>
+              <span class="skill-chip">MaxEnt</span>
+              <span class="skill-chip">R Spatial</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Client Voices</div>
+        <h2 class="section-title">Trusted by Organizations Worldwide</h2>
+      </div>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">GeoSpectra delivered a comprehensive land use analysis that exceeded every expectation. Their QGIS expertise and clear communication made a complex project seamless from start to finish.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">WB</div>
+              <div>
+                <div class="author-name">William Barnard</div>
+                <div class="author-role">Director, Urban Planning, City of Melbourne</div>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">The flood risk atlas produced by GeoSpectra has become the cornerstone of our disaster preparedness strategy. Their hydrological modeling methodology was world-class.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SN</div>
+              <div>
+                <div class="author-name">Dr. Sarah Nguyen</div>
+                <div class="author-role">Senior Researcher, UN Environment Programme</div>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">Outstanding precision in their satellite imagery analysis. Their change detection pipeline saved us months of manual review and delivered accuracy results we couldn't achieve internally.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RO</div>
+              <div>
+                <div class="author-name">Rafael Okonkwo</div>
+                <div class="author-role">VP Operations, AfriForest Conservation</div>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev-testimonial" aria-label="Previous testimonial">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="slider-dots" id="slider-dots">
+            <div class="slider-dot active" data-index="0"></div>
+            <div class="slider-dot" data-index="1"></div>
+            <div class="slider-dot" data-index="2"></div>
+          </div>
+          <button class="slider-btn" id="next-testimonial" aria-label="Next testimonial">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-badge">Get in Touch</div>
+          <h2 class="section-title">Let's Map Your Next Project</h2>
+          <p class="contact-desc">Ready to unlock the power of your spatial data? Tell us about your project and we'll connect you with the right specialist within 24 hours.</p>
+          <div class="contact-details">
+            <div class="contact-item" id="contact-email">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">hello@geospectra.io</div>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-phone">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-value">+1 (555) GEO-DATA</div>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Headquarters</div>
+                <div class="contact-value">Geneva, Switzerland · Remote Globally</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="form-name">Full Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-email">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="jane@organization.org" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-service">Service Required</label>
+              <select id="form-service" class="form-input form-select">
+                <option value="">Select a service...</option>
+                <option>Spatial Analysis & Modeling</option>
+                <option>Remote Sensing & Imagery</option>
+                <option>Terrain & DEM Analysis</option>
+                <option>Cartographic Design</option>
+                <option>Web GIS Development</option>
+                <option>Environmental GIS</option>
+                <option>Custom / Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-message">Project Brief</label>
+              <textarea id="form-message" class="form-input form-textarea" rows="5" placeholder="Describe your project, dataset types, geographic area, and timeline..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submit-contact-btn">
+              <span id="submit-text">Send Project Brief</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="form-success" style="display:none;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span>Message sent! We'll be in touch within 24 hours.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18" stroke="url(#footerGrad)" stroke-width="2"/>
+                <path d="M8 20 Q14 10 20 20 Q26 30 32 20" stroke="url(#footerGrad)" stroke-width="2" fill="none"/>
+                <line x1="20" y1="2" x2="20" y2="38" stroke="url(#footerGrad)" stroke-width="1" stroke-dasharray="2 3"/>
+                <line x1="2" y1="20" x2="38" y2="20" stroke="url(#footerGrad)" stroke-width="1" stroke-dasharray="2 3"/>
+                <circle cx="20" cy="20" r="3" fill="url(#footerGrad)"/>
+                <defs>
+                  <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#00d4ff"/>
+                    <stop offset="100%" style="stop-color:#00ff9d"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span class="logo-text">Geo<span class="logo-accent">Spectra</span></span>
+          </a>
+          <p class="footer-tagline">Precision geospatial analysis and QGIS solutions that transform spatial data into intelligence.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="GitHub">gh</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Spatial Analysis</a></li>
+            <li><a href="#services">Remote Sensing</a></li>
+            <li><a href="#services">Terrain Modeling</a></li>
+            <li><a href="#services">Web GIS</a></li>
+            <li><a href="#services">Environmental GIS</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#tools">Technology</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Certifications</h4>
+          <ul class="footer-links">
+            <li>QGIS Certified Professional</li>
+            <li>Esri ArcGIS Desktop Associate</li>
+            <li>Google Earth Engine</li>
+            <li>ISO 19115 (Metadata)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 GeoSpectra. All rights reserved.</p>
+        <p>Coordinates: 46.2044° N, 6.1432° E</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
